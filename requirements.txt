@@ -1,0 +1,10 @@
+nltk>=3.8
+tokenizers>=0.15.0
+datasets
+transformers
+peft
+accelerate
+bitsandbytes
+trl
+torch
+matplotlib

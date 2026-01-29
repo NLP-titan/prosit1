@@ -1,0 +1,195 @@
+{
+  "timestamp": "2026-01-29T06:40:30.039864",
+  "experiment_config": {
+    "preprocessing": {
+      "lowercase": true,
+      "number_normalization": "<NUM>",
+      "unk_threshold": 2,
+      "sentence_boundaries": [
+        "<s>",
+        "</s>"
+      ]
+    },
+    "evaluation_set": "test",
+    "ngram_orders": [
+      2,
+      3,
+      4
+    ],
+    "smoothing_methods": [
+      "laplace",
+      "witten_bell",
+      "modified_kn"
+    ],
+    "tokenization_types": [
+      "word",
+      "bpe"
+    ],
+    "tools": {
+      "laplace": "NLTK",
+      "witten_bell": "NLTK",
+      "modified_kn": "KenLM"
+    }
+  },
+  "results": [
+    {
+      "ngram_order": 2,
+      "smoothing": "laplace",
+      "perplexity": 815.1741645187428,
+      "coverage": 1.0,
+      "vocab_size": 9131,
+      "tokenization": "word"
+    },
+    {
+      "ngram_order": 2,
+      "smoothing": "witten_bell",
+      "perplexity": 145.79202865180994,
+      "coverage": 1.0,
+      "vocab_size": 9131,
+      "tokenization": "word"
+    },
+    {
+      "ngram_order": 2,
+      "smoothing": "modified_kn",
+      "perplexity": 135.7756757833291,
+      "coverage": 1.0,
+      "vocab_size": 9131,
+      "model_file": "word_2gram.arpa",
+      "tokenization": "word"
+    },
+    {
+      "ngram_order": 3,
+      "smoothing": "laplace",
+      "perplexity": 3635.721647602171,
+      "coverage": 1.0,
+      "vocab_size": 9131,
+      "tokenization": "word"
+    },
+    {
+      "ngram_order": 3,
+      "smoothing": "witten_bell",
+      "perplexity": 129.82383575804505,
+      "coverage": 1.0,
+      "vocab_size": 9131,
+      "tokenization": "word"
+    },
+    {
+      "ngram_order": 3,
+      "smoothing": "modified_kn",
+      "perplexity": 105.5690179192537,
+      "coverage": 1.0,
+      "vocab_size": 9131,
+      "model_file": "word_3gram.arpa",
+      "tokenization": "word"
+    },
+    {
+      "ngram_order": 4,
+      "smoothing": "laplace",
+      "perplexity": 5929.36895025324,
+      "coverage": 1.0,
+      "vocab_size": 9131,
+      "tokenization": "word"
+    },
+    {
+      "ngram_order": 4,
+      "smoothing": "witten_bell",
+      "perplexity": 132.354443801836,
+      "coverage": 1.0,
+      "vocab_size": 9131,
+      "tokenization": "word"
+    },
+    {
+      "ngram_order": 4,
+      "smoothing": "modified_kn",
+      "perplexity": 93.9754036573087,
+      "coverage": 1.0,
+      "vocab_size": 9131,
+      "model_file": "word_4gram.arpa",
+      "tokenization": "word"
+    },
+    {
+      "ngram_order": 2,
+      "smoothing": "laplace",
+      "perplexity": 621.5017290303414,
+      "coverage": 1.0,
+      "vocab_size": 4792,
+      "tokenization": "bpe",
+      "bpe_vocab_size": 5000
+    },
+    {
+      "ngram_order": 2,
+      "smoothing": "witten_bell",
+      "perplexity": 144.08059372485232,
+      "coverage": 0.9997280391623606,
+      "vocab_size": 4792,
+      "tokenization": "bpe",
+      "bpe_vocab_size": 5000
+    },
+    {
+      "ngram_order": 2,
+      "smoothing": "modified_kn",
+      "perplexity": 136.69456009890771,
+      "coverage": 1.0,
+      "vocab_size": 4792,
+      "model_file": "bpe_2gram.arpa",
+      "tokenization": "bpe",
+      "bpe_vocab_size": 5000
+    },
+    {
+      "ngram_order": 3,
+      "smoothing": "laplace",
+      "perplexity": 2170.6227119025625,
+      "coverage": 1.0,
+      "vocab_size": 4792,
+      "tokenization": "bpe",
+      "bpe_vocab_size": 5000
+    },
+    {
+      "ngram_order": 3,
+      "smoothing": "witten_bell",
+      "perplexity": 115.38466460532965,
+      "coverage": 0.9997280391623606,
+      "vocab_size": 4792,
+      "tokenization": "bpe",
+      "bpe_vocab_size": 5000
+    },
+    {
+      "ngram_order": 3,
+      "smoothing": "modified_kn",
+      "perplexity": 96.04854835825375,
+      "coverage": 1.0,
+      "vocab_size": 4792,
+      "model_file": "bpe_3gram.arpa",
+      "tokenization": "bpe",
+      "bpe_vocab_size": 5000
+    },
+    {
+      "ngram_order": 4,
+      "smoothing": "laplace",
+      "perplexity": 3264.855895293973,
+      "coverage": 1.0,
+      "vocab_size": 4792,
+      "tokenization": "bpe",
+      "bpe_vocab_size": 5000
+    },
+    {
+      "ngram_order": 4,
+      "smoothing": "witten_bell",
+      "perplexity": 117.03563530682241,
+      "coverage": 0.9997280391623606,
+      "vocab_size": 4792,
+      "tokenization": "bpe",
+      "bpe_vocab_size": 5000
+    },
+    {
+      "ngram_order": 4,
+      "smoothing": "modified_kn",
+      "perplexity": 85.5937876605443,
+      "coverage": 1.0,
+      "vocab_size": 4792,
+      "model_file": "bpe_4gram.arpa",
+      "tokenization": "bpe",
+      "bpe_vocab_size": 5000
+    }
+  ]
+}
